@@ -105,3 +105,14 @@ La simulation valide la faisabilité fonctionnelle
 d'un système wearable connecté capable de détecter
 des anomalies et de transmettre les informations
 à distance en temps réel.
+
+## Simulation interactive Wokwi
+
+Le prototype Smart Vest PowerLift V2 est disponible
+en simulation sur Wokwi.
+
+[Lancer la simulation Smart Vest PowerLift V2](https://wokwi.com/projects/482695449899535361)
+
+La simulation permet de tester les capteurs, les
+alertes visuelles et sonores ainsi que la
+communication MQTT avec HiveMQ.
