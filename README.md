@@ -117,23 +117,24 @@ La simulation permet de tester les capteurs, les
 alertes visuelles et sonores ainsi que la
 communication MQTT avec HiveMQ.
 
+
 ## Captures et validation expérimentale en simulation
 
 ### 1. Fonctionnement normal
-![Etat normal](captures/01_Etat_normal.png)
+![Etat normal](01_Etat_normal.png)
 
 ### 2. Alerte posturale
-![Alerte posturale](captures/02_Alerte_posturale.png)
+![Alerte posturale](02_Alerte_posturale.png)
 
 ### 3. Alerte cardiaque - 180 BPM
-![Alerte cardiaque](captures/03_Alerte_cardiaque.png)
+![Alerte cardiaque](03_Alerte_cardiaque.png)
 
 ### 4. Alerte thermique - 40°C
-![Alerte thermique](captures/04_Alerte_thermique.png)
+![Alerte thermique](04_Alerte_thermique.png)
 
 ### 5. Réception MQTT - Etat normal
-![MQTT normal](captures/05_MQTT_Normal.png)
+![MQTT normal](05_MQTT_Normal.png)
 
 ### 6. Réception MQTT - Etat alerte
-![MQTT alerte](captures/06_MQTT_Alerte.png)
+![MQTT alerte](06_MQTT_Alerte.png)
 
